@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m high school student<br>💬 Python and Lua re-engineer<br>⚡ Beginner Web Developer
+💬 Python and Lua re-engineer<br>⚡ Beginner Web Developer
 
 
 ## 🌐 Socials:
