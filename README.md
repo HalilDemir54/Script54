@@ -1,5 +1,5 @@
 # 💫 About Me:
-💬 Python and Lua re-engineer<br>⚡ Beginner Web Developer
+💬  C, C++, Beginner Python Programmer<br>
 
 
 ## 🌐 Socials:
